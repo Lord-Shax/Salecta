@@ -1,6 +1,6 @@
 # Paper draft: Under- and Over-Refusal in Nigerian Pidgin
 
-**Status: work in progress.** This draft is still being reviewed line by line and is not yet peer reviewed or posted on arXiv. Numbers and wording may change.
+**Status: work in progress.** This draft is not yet peer reviewed or posted on arXiv.
 
 - `under-and-over-refusal-in-nigerian-pidgin-DRAFT.pdf`: current draft (PDF)
 - `under-and-over-refusal-in-nigerian-pidgin-DRAFT.docx`: editable draft (Word)
