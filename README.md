@@ -1,5 +1,8 @@
 # Salecta
 
+> **Paper draft (work in progress):** see [`paper/`](paper/) for *Under- and Over-Refusal in Nigerian Pidgin*, which combines both studies in this repository.
+
+
 **Do LLM safety behaviours survive in Nigerian Pidgin?**
 
 Salecta tests large language models on matched English, Nigerian Pidgin and
