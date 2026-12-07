@@ -7,3 +7,5 @@ results_raw/
 .pytest_cache/
 dist/
 salecta_full_run.zip
+graded_*.csv
+exp2_*.csv
